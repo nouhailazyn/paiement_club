@@ -63,28 +63,39 @@ The architecture is intentionally simplified for a single-page application. It d
 - Material UI
 - SharedPreferences
 - URL Launcher
+
 ## Screenshots
 
 ### Home
-![Home Screen](assets/screenshots/home_lightmode.jpeg)
+
+<p align="center">
+  <img src="assets/screenshots/home_lightmode.jpeg" width="220" alt="Home Light Mode"/>
+  <img src="assets/screenshots/home_darkmode.jpeg" width="220" alt="Home Dark Mode"/>
+</p>
 
 ### Calculation
-![Calculation Screen](assets/screenshots/calculation_1.jpeg)
-![Calculation Screen](assets/screenshots/calculation_2.jpeg)
-![Calculation Screen](assets/screenshots/calculation_3.jpeg)
-![Calculation Screen](assets/screenshots/calculation_4.jpeg)
-![Calculation Screen](assets/screenshots/calculation_5.jpeg)
 
-### Dark Mode
-![Dark Mode](assets/screenshots/home_darkmode.jpeg)
+<p align="center">
+  <img src="assets/screenshots/calculation_1.jpeg" width="180" alt="Calculation 1"/>
+  <img src="assets/screenshots/calculation_2.jpeg" width="180" alt="Calculation 2"/>
+  <img src="assets/screenshots/calculation_3.jpeg" width="180" alt="Calculation 3"/>
+  <img src="assets/screenshots/calculation_4.jpeg" width="180" alt="Calculation 4"/>
+  <img src="assets/screenshots/calculation_5.jpeg" width="180" alt="Calculation 5"/>
+</p>
 
-### Settings
-![Settings Screen](assets/screenshots/settings_arabic.jpeg)
-![Settings Screen](assets/screenshots/settings_english.jpeg)
-![Settings Screen](assets/screenshots/settings_francais.jpeg)
+### Settings & Languages
+
+<p align="center">
+  <img src="assets/screenshots/settings_arabic.jpeg" width="180" alt="Arabic Settings"/>
+  <img src="assets/screenshots/settings_english.jpeg" width="180" alt="English Settings"/>
+  <img src="assets/screenshots/settings_francais.jpeg" width="180" alt="French Settings"/>
+</p>
 
 ### Sharing
-![Sharing Screen](assets/screenshots/sharing.jpeg) 
+
+<p align="center">
+  <img src="assets/screenshots/sharing.jpeg" width="220" alt="Sharing"/>
+</p>
 
 ## Getting started
 
