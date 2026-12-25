@@ -63,6 +63,28 @@ The architecture is intentionally simplified for a single-page application. It d
 - Material UI
 - SharedPreferences
 - URL Launcher
+## Screenshots
+
+### Home
+![Home Screen](assets/screenshots/home_lightmode.jpeg)
+
+### Calculation
+![Calculation Screen](assets/screenshots/calculation_1.jpeg)
+![Calculation Screen](assets/screenshots/calculation_2.jpeg)
+![Calculation Screen](assets/screenshots/calculation_3.jpeg)
+![Calculation Screen](assets/screenshots/calculation_4.jpeg)
+![Calculation Screen](assets/screenshots/calculation_5.jpeg)
+
+### Dark Mode
+![Dark Mode](assets/screenshots/home_darkmode.jpeg)
+
+### Settings
+![Settings Screen](assets/screenshots/settings_arabic.jpeg)
+![Settings Screen](assets/screenshots/settings_english.jpeg)
+![Settings Screen](assets/screenshots/settings_francais.jpeg)
+
+### Sharing
+![Sharing Screen](assets/screenshots/sharing.jpeg) 
 
 ## Getting started
 
