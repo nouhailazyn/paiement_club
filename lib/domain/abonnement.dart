@@ -17,7 +17,7 @@ class Abonnement {
     return r;
   }
 
-  double mensuelDe(int m) => (base + services) * (1 - remiseDe(m) / 100);
+  double mensuelDe(int m) => ((base + services) * (1 - remiseDe(m) / 100) * 100).round() / 100;
   double totalDe(int m) => mensuelDe(m) * m + inscription;
 
   double get mensuel => mensuelDe(mois);

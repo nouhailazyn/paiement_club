@@ -12,4 +12,12 @@ void main() {
     expect(a.totalDe(3), 640);
     expect(a.totalDe(12), 2020);
   });
+  // arrondi test
+  test('arrondi de la mensualité avant multiplication', () {
+    final a = Abonnement()
+      ..prix = 99.99
+      ..remise12 = 15;
+    expect(a.mensuelDe(12), 84.99);
+    expect(a.totalDe(12), closeTo(1019.88, 0.001));
+  });
 }
